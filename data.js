@@ -95,6 +95,7 @@ const tiersData = [
             "待定/12.PNG", //藍死神 涅部隊
             "UATier1.5/43.webp", //藍灰姑娘 LIPPS
             "UATier1/4.jpg", //藍Roze 皇帝
+            "UATier2/71.PNG", //藍D.Gray man 神田
             {
                 src: "UATier1.5/31.jpeg", //藍命石 助手
                 newSrc: "UATier1.5/31_deck.jpeg"
@@ -171,7 +172,6 @@ const tiersData = [
             "待定/11.PNG", //藍死神 夜一
             "待定/9.PNG", //藍死神 一露戀
             "待定/10.PNG", //藍死神 一露白
-            "UATier2/71.PNG", //藍D.Gray man 神田
             "UATier2/45.png", //綠NIKKE 拉普拉斯
             "UATier2/46.PNG", //綠SAO GGO
             "UATier2/47.PNG", //綠拉打 W
