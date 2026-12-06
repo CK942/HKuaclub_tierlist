@@ -179,8 +179,8 @@ const tiersData = [
             "待定/9.PNG", //藍死神 一露戀
             "待定/10.PNG", //藍死神 一露白
             "UATier1.5/44.PNG", //藍D.Gray man 男主
-            "UATier1.5/74.png", //藍馬娘 目白麥昆
-            "UATier1.5/75.png", //藍馬娘 魯鐸象徵
+            "UATier2/74.png", //藍馬娘 目白麥昆
+            "UATier2/75.png", //藍馬娘 魯鐸象徵
             "UATier2/45.png", //綠NIKKE 拉普拉斯
             "UATier2/46.PNG", //綠SAO GGO
             "UATier2/47.PNG", //綠拉打 W
