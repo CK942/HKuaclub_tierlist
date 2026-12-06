@@ -28,6 +28,10 @@ const tiersData = [
                 src: "UATier1/10.jpeg", //紅天元 大哥
                 newSrc: "UATier1/10_deck.jpeg"
             },
+            {
+                src: "UATier1/11.peg", //綠馬娘 伏特加(Free pay)
+                newSrc: "UATier1/11_deck.peg"
+            },
         ]
     },
     { 
@@ -87,6 +91,7 @@ const tiersData = [
             },
             "UATier3.1/83.webp", //黃物語 撫子
             "UATier3.1/84.webp", //黃物語 Fire sister
+            "UATier1.5/51.png" //黃馬娘 小栗帽
             "UATier1.5/18.png", //藍超時空 三角戀
             "UATier1.5/19.png", //藍灰姑娘 扭蛋姬
             "UATier1.5/20.png", //藍超時空 自爆機
@@ -102,12 +107,12 @@ const tiersData = [
             },
             "UATier1.5/32.jpeg", //藍命石 嘟嘟嘟
             "UATier2/38.PNG", //藍Re0 蕾姆
-            "UATier1.5/44.PNG", //藍D.Gray man 男主
             "待定/298.webp", //綠小圓 Magius
             "UATier0/3.jpeg", //綠無職 迷宮
             "UATier1.5/30.jpeg", //綠命石 打工戰士
             "UATier1.5/36.jpeg", //綠Re0 EMT
-            "UATier1.5/48.png" //綠物語 忍野扇+老倉
+            "UATier1.5/48.png", //綠物語 忍野扇+老倉
+            "UATier1.5/48.png" //綠馬娘 無聲鈴
         ]
     },
     { 
@@ -162,6 +167,7 @@ const tiersData = [
             "UATier1.5/15.PNG", //黃超時 蘭花雪露
             "UATier3.1/77.webp", //黃小圓 巴麻美
             "UATier2/64.PNG", //黃Re0 純蕾
+            "UATier1.5/73.png" //黃馬娘 米浴
             "UATier2/36.PNG", //藍王者 飛信隊
             "UATier2/37.png", //藍學媽 十王
             "UATier2/39.PNG", //藍學媽 補習班
@@ -172,6 +178,9 @@ const tiersData = [
             "待定/11.PNG", //藍死神 夜一
             "待定/9.PNG", //藍死神 一露戀
             "待定/10.PNG", //藍死神 一露白
+            "UATier1.5/44.PNG", //藍D.Gray man 男主
+            "UATier1.5/74.png" //藍馬娘 目白麥昆
+            "UATier1.5/75.png" //藍馬娘 魯鐸象徵
             "UATier2/45.png", //綠NIKKE 拉普拉斯
             "UATier2/46.PNG", //綠SAO GGO
             "UATier2/47.PNG", //綠拉打 W
