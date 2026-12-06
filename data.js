@@ -29,8 +29,8 @@ const tiersData = [
                 newSrc: "UATier1/10_deck.jpeg"
             },
             {
-                src: "UATier1/11.peg", //綠馬娘 伏特加(Free pay)
-                newSrc: "UATier1/11_deck.peg"
+                src: "UATier1/11.png", //綠馬娘 伏特加(Free pay)
+                newSrc: "UATier1/11_deck.png"
             },
         ]
     },
