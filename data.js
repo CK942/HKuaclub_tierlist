@@ -112,7 +112,7 @@ const tiersData = [
             "UATier1.5/30.jpeg", //綠命石 打工戰士
             "UATier1.5/36.jpeg", //綠Re0 EMT
             "UATier1.5/48.png", //綠物語 忍野扇+老倉
-            "UATier1.5/48.png", //綠馬娘 無聲鈴
+            "UATier1.5/50.png", //綠馬娘 無聲鈴
         ]
     },
     { 
@@ -167,7 +167,7 @@ const tiersData = [
             "UATier1.5/15.PNG", //黃超時 蘭花雪露
             "UATier3.1/77.webp", //黃小圓 巴麻美
             "UATier2/64.PNG", //黃Re0 純蕾
-            "UATier1.5/73.png", //黃馬娘 米浴
+            "UATier2/73.png", //黃馬娘 米浴
             "UATier2/36.PNG", //藍王者 飛信隊
             "UATier2/37.png", //藍學媽 十王
             "UATier2/39.PNG", //藍學媽 補習班
