@@ -28,10 +28,6 @@ const tiersData = [
                 src: "UATier1/10.jpeg", //紅天元 大哥
                 newSrc: "UATier1/10_deck.jpeg"
             },
-            {
-                src: "UATier1/11.png", //綠馬娘 伏特加(Free pay)
-                newSrc: "UATier1/11_deck.png"
-            },
         ]
     },
     { 
@@ -113,6 +109,10 @@ const tiersData = [
             "UATier1.5/36.jpeg", //綠Re0 EMT
             "UATier1.5/48.png", //綠物語 忍野扇+老倉
             "UATier1.5/50.png", //綠馬娘 無聲鈴
+            {
+                src: "UATier1/11.png", //綠馬娘 伏特加(Free pay)
+                newSrc: "UATier1/11_deck.png"
+            },
         ]
     },
     { 
