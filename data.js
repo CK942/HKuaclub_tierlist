@@ -237,27 +237,27 @@ const tiersData = [
             "UATier3.1/28.webp", //紫筋肉人 黑洞人
             "UATier3.1/29.webp", //紫鋼錬 大總統
             "UATier3.1/30.webp", //紫犬夜叉 殺生丸
-            "UATier3.1/31.webp",
-            "UATier3.1/32.webp",
-            "UATier3.1/33.webp",
-            "UATier3.1/34.webp",
-            "UATier3.1/35.webp",
-            "UATier3.1/36.webp",
-            "UATier3.1/37.webp",
-            "UATier3.1/38.webp",
-            "UATier3.1/39.webp",
-            "UATier3.1/40.webp",
-            "UATier3.1/41.webp",
-            "UATier3.1/42.webp",
-            "UATier3.1/43.png",
-            "UATier3.1/44.webp",
-            "UATier3.1/45.webp",
-            "UATier3.1/46.webp",
-            "UATier3.1/47.webp",
-            "UATier3.1/49.webp",
-            "UATier3.1/50.png",
-            "UATier3.1/51.webp",
-            "UATier3.1/64.webp",
+            "UATier3.1/31.webp", //紅imas Starylight
+            "UATier3.1/32.webp", //紅魯 學園
+            "UATier3.1/33.webp", //紅BL 凜
+            "UATier3.1/34.webp", //紅排 日向
+            "UATier3.1/35.webp", //紅排 日向+月島
+            "UATier3.1/36.webp", //紅黑五 主角+團長
+            "UATier3.1/37.webp", //紅Noir 黑肉機
+            "UATier3.1/38.webp", //紅Noir 鎖機
+            "UATier3.1/39.webp", //紅巨 4分艾連
+            "UATier3.1/40.webp", //紅幽遊 飛影+藏馬
+            "UATier3.1/41.webp", //紅黑五 主角+龍女
+            "UATier3.1/42.webp", //紅TOA
+            "UATier3.1/43.png", //紅不死 風子+Andy
+            "UATier3.1/44.webp", //紅shy SHY
+            "UATier3.1/45.webp", //紅香開 三傻
+            "UATier3.1/46.webp", //紅超時 破碎家庭
+            "UATier3.1/47.webp", //紅超時 林明美+一條輝
+            "UATier3.1/49.webp", //紅shy SHY+眠龍
+            "UATier3.1/50.png", //紅To Love 古手川
+            "UATier3.1/51.webp", //紅拉打 龍騎
+            "UATier3.1/64.webp", //紅鏈 姬野
             "UATier3.1/65.webp",
             "UATier3.1/66.webp",
             "UATier3.1/67.webp",
