@@ -235,84 +235,84 @@ const tiersData = [
             "UATier3.1/25.PNG", //紫神樂 拍賣會
             "UATier3.1/27.webp", //紫劍心 志志雄
             "UATier3.1/28.webp", //紫筋肉人 黑洞人
-            "UATier3.1/29.webp", //紫鋼錬 大總統
-            "UATier3.1/30.webp", //紫犬夜叉 殺生丸
-            "UATier3.1/31.webp", //紅imas Starylight
-            "UATier3.1/32.webp", //紅魯 學園
-            "UATier3.1/33.webp", //紅BL 凜
-            "UATier3.1/34.webp", //紅排 日向
-            "UATier3.1/35.webp", //紅排 日向+月島
-            "UATier3.1/36.webp", //紅黑五 主角+團長
-            "UATier3.1/37.webp", //紅Noir 黑肉機
-            "UATier3.1/38.webp", //紅Noir 鎖機
-            "UATier3.1/39.webp", //紅巨 4分艾連
-            "UATier3.1/40.webp", //紅幽遊 飛影+藏馬
-            "UATier3.1/41.webp", //紅黑五 主角+龍女
-            "UATier3.1/42.webp", //紅TOA
-            "UATier3.1/43.png", //紅不死 風子+Andy
-            "UATier3.1/44.webp", //紅shy SHY
-            "UATier3.1/45.webp", //紅香開 三傻
-            "UATier3.1/46.webp", //紅超時 破碎家庭
-            "UATier3.1/47.webp", //紅超時 林明美+一條輝
-            "UATier3.1/49.webp", //紅shy SHY+眠龍
-            "UATier3.1/50.png", //紅To Love 古手川
-            "UATier3.1/51.webp", //紅拉打 龍騎
-            "UATier3.1/64.webp", //紅鏈 姬野
-            "UATier3.1/65.webp", //黃SAO 三傻
-            "UATier3.1/66.webp", //黃NIKKE 記憶
-            "UATier3.1/67.webp", //黃SAO 女神
-            "UATier3.1/68.webp", //黃SAO 阿絲娜+yugo
-            "UATier3.1/69.webp", //黃Noir
-            "UATier3.1/70.webp", //黃怪8 琪可露
-            "UATier3.1/71.webp", //黃怪8 亞白+巿川
-            "UATier3.1/72.webp", //黃拉打 時王
-            "UATier3.1/73.webp", //黃拉打 01
-            "UATier3.1/74.webp", //黃百女 唐音
-            "UATier3.1/75.webp", //黃2.5 莉莉亞
-            "UATier3.1/78.webp", //黃防風 獅子頭
-            "UATier3.1/79.webp", //黃防風 總長
-            "UATier3.1/80.webp", //黃一拳 龍卷
-            "UATier3.1/81.webp", //黃明日 W
-            "UATier3.1/85.webp", //黃拉打 糖
-            "UATier3.1/87.webp", //黃To Love 大暗
-            "UATier3.1/88.webp", //黃鬼滅 兄妹
-            "UATier3.1/89.webp", //黃喰種 琲世
-            "UATier3.1/90.webp", //黃BL 誠士郎
-            "UATier3.1/91.webp", //黃王者 李牧
-            "UATier3/92.webp", //黃imas 櫻木真乃
-            "UATier3/93.webp", //黃魔都 六番隊
-            "UATier3/94.webp", //黃imas 七草
-            "UATier3/95.webp", //黃坂 狙+信
-            "UATier3/97.png", //黃灰姑娘 Beyound the starlight
-            "UATier3/98.webp", //藍魯 口口機
-            "UATier3/99.webp", //藍SAO 夫妻劍
-            "UATier3/100.webp", //藍咒 宿+虎
-            "UATier3/101.webp", //藍巨 兵長
-            "UATier3/102.webp", //藍巨 皇女+兵長
-            "UATier3/103.webp", //藍Shy 英雄
-            "UATier3/104.webp", //藍拉打 ooo
-            "UATier3/106.webp", //藍明日 兔+煌
-            "UATier3/107.webp", //藍明日 凱爾希
-            "UATier3/108.webp", //藍2.5 空挺隊
-            "UATier3/110.webp", //藍鋼 上校
-            "UATier3/111.webp", //藍咒 七海+宿
-            "UATier3/112.webp", //藍明日 迷迭香+兔
-            "UATier3/113.webp", //藍拉打 火箭
-            "UATier3/114.webp", //藍王者 三傻
-            "UATier3/115.webp", //藍HxH 炸彈
-            "UATier3/116.webp", //藍機械子
-            "UATier3/117.webp", //藍巨 皇女
-            "UATier3/118.png", //藍imas 福丸 小糸
-            "UATier3/119.webp", //藍史 紫苑+史
-            "UATier3/120.webp", //藍魯 口口機+神虎
-            "UATier3/121.webp", //綠百女 藥善
-            "UATier3/122.webp", //綠怪8
-            "UATier3/123.webp", //綠防風 櫻遙+蘇枋
-            "UATier3/124.webp", //綠拉打 DCD
-            "UATier3/125.webp", //綠魔都 醜鬼
-            "UATier3/126.webp", //綠魯 大蘭
-            "UATier3/127.webp", //綠史 暴風龍
-            "UATier3/129.webp", //
+            "UATier3.1/29.webp", //紫鋼錬 金布里+大總統
+            "UATier3.1/30.webp", //紫鋼錬 大總統+安比+賴斯黛
+            "UATier3.1/31.webp", //紫犬夜叉 殺生丸
+            "UATier3.1/32.webp", //紅imas Starylight
+            "UATier3.1/33.webp", //紅魯 學園
+            "UATier3.1/34.webp", //紅BL 凜
+            "UATier3.1/35.webp", //紅排 日向
+            "UATier3.1/36.webp", //紅排 日向+月島
+            "UATier3.1/37.webp", //紅黑五 主角+團長
+            "UATier3.1/38.webp", //紅Noir 黑肉機
+            "UATier3.1/39.webp", //紅Noir 鎖機
+            "UATier3.1/40.webp", //紅巨 4分艾連
+            "UATier3.1/41.webp", //紅幽遊 飛影+藏馬
+            "UATier3.1/42.webp", //紅黑五 主角+龍女
+            "UATier3.1/43.png", //紅TOA
+            "UATier3.1/44.webp", //紅不死 風子+Andy
+            "UATier3.1/45.webp", //紅shy SHY
+            "UATier3.1/46.webp", //紅香開 三傻
+            "UATier3.1/47.webp", //紅超時 破碎家庭
+            "UATier3.1/49.webp", //紅超時 林明美+一條輝
+            "UATier3.1/50.png", //紅shy SHY+眠龍
+            "UATier3.1/51.webp", //紅To Love 古手川
+            "UATier3.1/64.webp", //紅拉打 龍騎
+            "UATier3.1/65.webp", //紅鏈 姬野
+            "UATier3.1/66.webp", //黃SAO 三傻
+            "UATier3.1/67.webp", //黃NIKKE 記憶
+            "UATier3.1/68.webp", //黃SAO 女神
+            "UATier3.1/69.webp", //黃SAO 阿絲娜+yugo
+            "UATier3.1/70.webp", //黃Noir
+            "UATier3.1/71.webp", //黃怪8 琪可露
+            "UATier3.1/72.webp", //黃怪8 亞白+巿川
+            "UATier3.1/73.webp", //黃拉打 時王
+            "UATier3.1/74.webp", //黃拉打 01
+            "UATier3.1/75.webp", //黃百女 唐音
+            "UATier3.1/78.webp", //黃2.5 莉莉亞
+            "UATier3.1/79.webp", //黃防風 獅子頭
+            "UATier3.1/80.webp", //黃防風 總長
+            "UATier3.1/81.webp", //黃一拳 龍卷
+            "UATier3.1/85.webp", //黃明日 W
+            "UATier3.1/87.webp", //黃拉打 糖
+            "UATier3.1/88.webp", //黃To Love 大暗
+            "UATier3.1/89.webp", //黃鬼滅 兄妹
+            "UATier3.1/90.webp", //黃喰種 琲世
+            "UATier3.1/91.webp", //黃BL 誠士郎
+            "UATier3/92.webp", //黃王者 李牧
+            "UATier3/93.webp", //黃imas 櫻木真乃
+            "UATier3/94.webp", //黃魔都 六番隊
+            "UATier3/95.webp", //黃imas 七草
+            "UATier3/97.png", //黃坂 狙+信
+            "UATier3/98.webp", //黃灰姑娘 Beyound the starlight
+            "UATier3/99.webp", //藍魯 口口機
+            "UATier3/100.webp", //藍SAO 夫妻劍
+            "UATier3/101.webp", //藍咒 宿+虎
+            "UATier3/102.webp", //藍巨 兵長
+            "UATier3/103.webp", //藍巨 皇女+兵長
+            "UATier3/104.webp", //藍Shy 英雄
+            "UATier3/106.webp", //藍拉打 ooo
+            "UATier3/107.webp", //藍明日 兔+煌
+            "UATier3/108.webp", //藍明日 凱爾希
+            "UATier3/110.webp", //藍2.5 空挺隊
+            "UATier3/111.webp", //藍鋼 上校
+            "UATier3/112.webp", //藍咒 七海+宿
+            "UATier3/113.webp", //藍明日 迷迭香+兔
+            "UATier3/114.webp", //藍拉打 火箭
+            "UATier3/115.webp", //藍王者 三傻
+            "UATier3/116.webp", //藍HxH 炸彈
+            "UATier3/117.webp", //藍機械子
+            "UATier3/118.png", //藍巨 皇女
+            "UATier3/119.webp", //藍imas 福丸 小糸
+            "UATier3/120.webp", //藍史 紫苑+史
+            "UATier3/121.webp", //藍魯 口口機+神虎
+            "UATier3/122.webp", //綠百女 藥善
+            "UATier3/123.webp", //綠怪8
+            "UATier3/124.webp", //綠防風 櫻遙+蘇枋
+            "UATier3/125.webp", //綠拉打 DCD
+            "UATier3/126.webp", //綠魔都 醜鬼
+            "UATier3/127.webp", //綠魯 大蘭
+            "UATier3/129.webp", //綠史 暴風龍
             "UATier3/130.webp", //綠HxH 古拿比加
             "UATier3/131.png", //綠魔都 七番隊
             "UATier3/132.png", //綠百女 好本 靜
