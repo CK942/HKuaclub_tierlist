@@ -258,22 +258,22 @@ const tiersData = [
             "UATier3.1/50.png", //紅To Love 古手川
             "UATier3.1/51.webp", //紅拉打 龍騎
             "UATier3.1/64.webp", //紅鏈 姬野
-            "UATier3.1/65.webp",
-            "UATier3.1/66.webp",
-            "UATier3.1/67.webp",
-            "UATier3.1/68.webp",
-            "UATier3.1/69.webp",
-            "UATier3.1/70.webp",
-            "UATier3.1/71.webp",
-            "UATier3.1/72.webp",
-            "UATier3.1/73.webp",
-            "UATier3.1/74.webp",
-            "UATier3.1/75.webp",
-            "UATier3.1/78.webp",
-            "UATier3.1/79.webp",
-            "UATier3.1/80.webp",
-            "UATier3.1/81.webp", 
-            "UATier3.1/85.webp",
+            "UATier3.1/65.webp", //黃SAO 三傻
+            "UATier3.1/66.webp", //黃NIKKE 記憶
+            "UATier3.1/67.webp", //黃SAO 女神
+            "UATier3.1/68.webp", //黃SAO 阿絲娜+yugo
+            "UATier3.1/69.webp", //黃Noir
+            "UATier3.1/70.webp", //黃怪8 琪可露
+            "UATier3.1/71.webp", //黃怪8 亞白+巿川
+            "UATier3.1/72.webp", //黃拉打 時王
+            "UATier3.1/73.webp", //黃拉打 01
+            "UATier3.1/74.webp", //黃百女 唐音
+            "UATier3.1/75.webp", //黃2.5 莉莉亞
+            "UATier3.1/78.webp", //黃防風 獅子頭
+            "UATier3.1/79.webp", //黃防風 總長
+            "UATier3.1/80.webp", //黃一拳 龍卷
+            "UATier3.1/81.webp", //黃明日 W
+            "UATier3.1/85.webp", //
             "UATier3.1/87.webp",
             "UATier3.1/88.webp",
             "UATier3.1/89.webp",
