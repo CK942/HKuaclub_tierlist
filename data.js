@@ -28,6 +28,10 @@ const tiersData = [
                 src: "UATier1/10.jpeg", //紅天元 大哥
                 newSrc: "UATier1/10_deck.jpeg"
             },
+            {
+                src: "UATier1/11.png", //綠馬娘 伏特加(Free pay)
+                newSrc: "UATier1/11_deck.png"
+            },
         ]
     },
     { 
@@ -64,6 +68,7 @@ const tiersData = [
             "UATier1.5/47.PNG", //紫D.Gray man 挪亞一族
             "UATier2/3.webp", //紫物語 忍野忍
             "UATier4/23.webp", //紫物語 貓
+            "UATier3.1/4.webp", //紫我英 柄+Lady
             "UATier2/23.webp", //紅王者 贏政
             "UATier1/3.jpeg", //紅鏈鋸 6分鏈
             "UATier0/2.PNG", //紅EVA 初號機
@@ -109,10 +114,7 @@ const tiersData = [
             "UATier1.5/36.jpeg", //綠Re0 EMT
             "UATier1.5/48.png", //綠物語 忍野扇+老倉
             "UATier1.5/50.png", //綠馬娘 無聲鈴
-            {
-                src: "UATier1/11.png", //綠馬娘 伏特加(Free pay)
-                newSrc: "UATier1/11_deck.png"
-            },
+            
         ]
     },
     { 
@@ -213,7 +215,6 @@ const tiersData = [
             "UATier3.1/1.webp", //紫咒術 東堂
             "UATier3.1/2.webp", //紫魯魯修
             "UATier3.1/3.webp", //紫鬼滅 鬼王
-            "UATier3.1/4.webp", //紫我英 柄+Lady
             "UATier3.1/5.webp", //紫我英 翻修+渡我
             "UATier3.1/6.webp", //紫銀魂 白夜叉+桂小
             "UATier3.1/7.webp", //紫銀魂 白夜叉+高杉
