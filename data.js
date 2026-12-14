@@ -215,17 +215,30 @@ const tiersData = [
             "UATier3.1/51.webp", //紅To Love 古手川
             "UATier3.1/64.webp", //紅拉打 龍騎
             "UATier4/46.webp", //紅小圓 藍紅毛
+            "UATier4/38.webp", //紅我英 爆豪+切島
+            "UATier4/39.webp", //紅我英 雞+兔
+            "UATier4/40.webp", //紅我英 雞+切島
+            "UATier3.1/41.webp", //紅幽遊 飛影+藏馬
+            "UATier3.1/43.png", //紅TOA
+            "UATier3.1/34.webp", //紅BL 凜
             "UATier2/25.webp", //黃暗影 皇女
             "UATier2/35.webp", //黃暗影 家姐
+            "UATier3.1/91.webp", //黃BL 誠士郎
+            "UATier3/93.webp", //黃imas 櫻木真乃
+            "UATier3/94.webp", //黃魔都 六番隊
             "UATier3.1/67.webp", //黃NIKKE 記憶
             "UATier3.1/71.webp", //黃怪8 琪可露
             "UATier3.1/72.webp", //黃怪8 亞白+巿川
             "UATier3/92.webp", //黃王者 李牧
+            "UATier3.1/74.webp", //黃拉打 01
+            "UATier3.1/75.webp", //黃百女 唐音
             "UATier2/44.webp", //藍無職 艾莉絲
             "UATier3/104.webp", //藍Shy 英雄
             "UATier3/101.webp", //藍咒 宿+虎
             "UATier3/112.webp", //藍咒 七海+宿
             "待定/10.PNG", //藍死神 一露白
+            "UATier3/102.webp", //藍巨 兵長
+            "UATier3/103.webp", //藍巨 皇女+兵長
             "UATier2/53.png", //綠天元 100分
             "UATier2/60.jpeg", //綠命石 D.mail
             "UATier2/62.PNG", //綠Re0 陽劍
@@ -237,6 +250,8 @@ const tiersData = [
             "UATier3/126.webp", //綠魔都 醜鬼
             "UATier2/49.png", //綠香開 雞+賽卡0
             "UATier2/50.png", //綠香開 雞兔
+            "UATier3/131.png", //綠魔都 天花
+            "UATier3/123.webp", //綠怪8
             ]
     },
     { 
@@ -266,15 +281,12 @@ const tiersData = [
             "UATier3.1/30.webp", //紫鋼錬 大總統+安比+賴斯黛
             "UATier3.1/31.webp", //紫犬夜叉 殺生丸
             "UATier3.1/33.webp", //紅魯 學園
-            "UATier3.1/34.webp", //紅BL 凜
             "UATier3.1/35.webp", //紅排 日向
             "UATier3.1/36.webp", //紅排 日向+月島
             "UATier3.1/37.webp", //紅黑五 主角+團長
             "UATier3.1/38.webp", //紅Noir 黑肉機
             "UATier3.1/39.webp", //紅Noir 鎖機
             "UATier3.1/40.webp", //紅巨 4分艾連
-            "UATier3.1/41.webp", //紅幽遊 飛影+藏馬
-            "UATier3.1/43.png", //紅TOA
             "UATier3.1/44.webp", //紅不死 風子+Andy
             "UATier3.1/46.webp", //紅香開 三傻
             "UATier3.1/47.webp", //紅超時 破碎家庭
@@ -285,8 +297,6 @@ const tiersData = [
             "UATier3.1/69.webp", //黃SAO 阿絲娜+yugo
             "UATier3.1/70.webp", //黃Noir
             "UATier3.1/73.webp", //黃拉打 時王
-            "UATier3.1/74.webp", //黃拉打 01
-            "UATier3.1/75.webp", //黃百女 唐音
             "UATier3.1/78.webp", //黃2.5 莉莉亞
             "UATier3.1/79.webp", //黃防風 獅子頭
             "UATier3.1/80.webp", //黃防風 總長
@@ -296,16 +306,11 @@ const tiersData = [
             "UATier3.1/88.webp", //黃To Love 大暗
             "UATier3.1/89.webp", //黃鬼滅 兄妹
             "UATier3.1/90.webp", //黃喰種 琲世
-            "UATier3.1/91.webp", //黃BL 誠士郎
-            "UATier3/93.webp", //黃imas 櫻木真乃
-            "UATier3/94.webp", //黃魔都 六番隊
             "UATier3/95.webp", //黃imas 七草
             "UATier3/97.png", //黃坂 狙+信
             "UATier3/98.webp", //黃灰姑娘 Beyound the starlight
             "UATier3/99.webp", //藍魯 口口機
             "UATier3/100.webp", //藍SAO 夫妻劍
-            "UATier3/102.webp", //藍巨 兵長
-            "UATier3/103.webp", //藍巨 皇女+兵長
             "UATier3/106.webp", //藍拉打 ooo
             "UATier3/107.webp", //藍明日 兔+煌
             "UATier3/108.webp", //藍明日 凱爾希
@@ -321,10 +326,8 @@ const tiersData = [
             "UATier3/120.webp", //藍史 紫苑+史
             "UATier3/121.webp", //藍魯 口口機+神虎
             "UATier3/122.webp", //綠百女 藥善
-            "UATier3/123.webp", //綠怪8
             "UATier3/124.webp", //綠防風 櫻遙+蘇枋
             "UATier3/130.webp", //綠HxH 古拿比加
-            "UATier3/131.png", //綠魔都 七番隊
             "UATier3/132.png", //綠百女 好本 靜
             "UATier3/JP5.png", //綠我獨 成hunter
         ]
@@ -368,9 +371,6 @@ const tiersData = [
             "UATier4/35.webp", //紅鬼滅 三傻
             "UATier4/36.webp", //紅imas 放學後
             "UATier4/37.webp", //紅TOA 男主+諾
-            "UATier4/38.webp", //紅我英 爆豪+切島
-            "UATier4/39.webp", //紅我英 雞+兔
-            "UATier4/40.webp", //紅我英 雞+切島
             "UATier4/41.webp", //紅銀魂 萬事屋
             "UATier4/42.webp", //紅銀魂 桂小
             "UATier4/43.webp", //紅鐵拳 一八
@@ -412,11 +412,11 @@ const tiersData = [
             "UATier4/85.webp", //黃美食 四天王
             "UATier4/86.webp", //黃NIKKE 拉批
             "UATier4/87.webp", //黃排少 音駒
-            "UATier4/88.webp",
-            "UATier4/90.webp",
-            "UATier4.1/91.webp",
-            "UATier4.1/92.webp",
-            "UATier4.1/93.webp",
+            "UATier4/88.webp", //黃排少 混校
+            "UATier4/90.webp", //黃咒 伏黑
+            "UATier4.1/91.webp", //黃史 菠羅
+            "UATier4.1/92.webp", //黃史 鬼人
+            "UATier4.1/93.webp", //
             "UATier4.1/94.webp",
             "UATier4.1/95.webp",
             "UATier4.1/96.webp",
